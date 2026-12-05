@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Mirror Claude Code session files to the Pixel Agents server on the Pi (append-only JSONL).
+PI="${PIXEL_AGENTS_PI:-wsb@192.168.15.7}"
+INTERVAL="${PIXEL_AGENTS_MIRROR_INTERVAL:-2}"
+SSH="ssh -o BatchMode=yes -o ConnectTimeout=3 -o ControlMaster=auto -o ControlPath=$HOME/.ssh/cm-pixel-%r@%h -o ControlPersist=10m -o ServerAliveInterval=15"
+while true; do
+  rsync -a --append-verify -e "$SSH" "$HOME/.claude/projects/" "$PI:.claude/projects/" 2>/dev/null
+  sleep "$INTERVAL"
+done
