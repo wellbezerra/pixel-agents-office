@@ -1,0 +1,863 @@
+[
+ {
+  "id": "maestro-0",
+  "name": "Maestro 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 45,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 45,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "maestro-1",
+  "name": "Maestro 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 45,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 45,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "maestro-2",
+  "name": "Maestro 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 45,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 45,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "planejador-0",
+  "name": "Planejador 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 275,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 275,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "planejador-1",
+  "name": "Planejador 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 275,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 275,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "planejador-2",
+  "name": "Planejador 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 275,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 275,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "dev-0",
+  "name": "Dev 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 210,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 210,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "dev-1",
+  "name": "Dev 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 210,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 210,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "dev-2",
+  "name": "Dev 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 210,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 210,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "mantenedor-0",
+  "name": "Mantenedor 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 25,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 25,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "mantenedor-1",
+  "name": "Mantenedor 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 25,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 25,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "mantenedor-2",
+  "name": "Mantenedor 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 25,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 25,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "validador-0",
+  "name": "Validador 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 130,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 130,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "validador-1",
+  "name": "Validador 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 130,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 130,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "validador-2",
+  "name": "Validador 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 130,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 130,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "revisor-0",
+  "name": "Revisor 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 0,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 0,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "revisor-1",
+  "name": "Revisor 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 0,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 0,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "revisor-2",
+  "name": "Revisor 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 0,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 0,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "pr-0",
+  "name": "PR 1",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "mop",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 175,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 175,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 29,
+    "s": 42,
+    "b": -18,
+    "c": 6,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "pr-1",
+  "name": "PR 2",
+  "body": "bust",
+  "eyeShape": "lashes",
+  "under": "basic",
+  "hair": "long",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 175,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 175,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 28,
+    "s": 55,
+    "b": 8,
+    "c": 15,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ },
+ {
+  "id": "pr-2",
+  "name": "PR 3",
+  "body": "flat",
+  "eyeShape": "plain",
+  "under": "basic",
+  "hair": "spiky",
+  "top": "long_sleeved_shirt",
+  "pants": "shorts",
+  "shoes": "boots",
+  "colors": {
+   "top": {
+    "h": 175,
+    "s": 70,
+    "b": 0,
+    "c": 10,
+    "colorize": true
+   },
+   "pants": {
+    "h": 175,
+    "s": 35,
+    "b": -45,
+    "c": 0,
+    "colorize": true
+   },
+   "hair": {
+    "h": 24,
+    "s": 54,
+    "b": -57,
+    "c": -57,
+    "colorize": true
+   },
+   "shoes": {
+    "h": 0,
+    "s": 0,
+    "b": 0,
+    "c": 0,
+    "palette": "Black"
+   }
+  }
+ }
+]

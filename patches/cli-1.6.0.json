@@ -1,0 +1,42 @@
+[
+ [
+  "if(e.palette!==void 0)return;let s=Go({",
+  "if(e.palette!==void 0)return;let dd=r.directory??(e.directoryName?$().directories.find(x=>x.name===e.directoryName):void 0);let s=Go({"
+ ],
+ [
+  "let s=Go({paletteCount:wt(),worn:[...t.values()].filter(i=>i.id!==e.id),picked:r.picked,directory:r.directory,reserved:Lh()});",
+  "let s=Go({paletteCount:wt(),worn:[...t.values()].filter(i=>i.id!==e.id&&i.directoryName!==e.directoryName),picked:r.picked,directory:dd,reserved:Lh()});"
+ ],
+ [
+  "nt=e}var di=null;function Gr(e,t,r,s,i,n,l,o,u,d,g){",
+  "nt=e}var di=(function(){const fs=require(\"fs\"),os=require(\"os\"),path=require(\"path\");const enc=x=>x.replace(/[\\/.]/g,\"-\");function dirs(){try{return (JSON.parse(fs.readFileSync(path.join(os.homedir(),\".pixel-agents\",\"config.json\"),\"utf-8\")).directories||[]).filter(d=>d&&d.name&&d.path)}catch{return[]}}function hidden(x){try{const pj=JSON.parse(fs.readFileSync(path.join(os.homedir(),\".pixel-agents\",\"projects.json\"),\"utf-8\")).projects||[];return pj.some(p=>!p.active&&(p.match||[]).some(m=>x&&(x.includes(m)||x.includes(enc(m)))))}catch{return false}}return function(q){if(hidden(q&&(q.cwd||q.projectDir)))return \"__HIDE__\";const ds=dirs();if(q&&q.projectDir){const b=path.basename(q.projectDir);let m=null;for(const d of ds){const e=enc(d.path);if((b===e||b.startsWith(e+\"-\"))&&(!m||e.length>enc(m.path).length))m=d}if(m)return m.name}if(q&&q.cwd){let best=null;for(const d of ds){if(q.cwd===d.path||q.cwd.startsWith(d.path+\"/\")){if(!best||d.path.length>best.path.length)best=d}}if(best)return best.name}return void 0}})();function Gr(e,t,r,s,i,n,l,o,u,d,g){"
+ ],
+ [
+  ")??Ha(K.basename(S));gi(t,S,i,n,l,o,u,d,g,f);",
+  ")??Ha(K.basename(S));if(f===\"__HIDE__\")return;gi(t,S,i,n,l,o,u,d,g,f);"
+ ],
+ [
+  "else{let S=i.current++,f=di?.({",
+  "else{if(di?.({cwd:r})===\"__HIDE__\")return;let S=i.current++,f=di?.({"
+ ],
+ [
+  "continue}t.add(c),console.log(`[Pixel Agents] Watcher: detected external session ${",
+  "continue}if(di?.({projectDir:e})===\"__HIDE__\"){t.add(c);continue}t.add(c),console.log(`[Pixel Agents] Watcher: detected external session ${"
+ ],
+ [
+  "return t[t.length-1]||e}function Hh(e,t,r,s,i,n,l,o){",
+  "return t[t.length-1]||e}function __lastMsgAge(f){try{const fd=z.openSync(f,\"r\"),st=z.fstatSync(fd),n=Math.min(st.size,262144),b=Buffer.alloc(n);z.readSync(fd,b,0,n,st.size-n);z.closeSync(fd);const m=[...b.toString(\"utf-8\").matchAll(/\"timestamp\":\"([^\"]+)\"/g)];if(!m.length)return 1/0;return Date.now()-Date.parse(m[m.length-1][1])}catch{return 1/0}}function Hh(e,t,r,s,i,n,l,o){"
+ ],
+ [
+  "try{S=z.readdirSync(h).filter(f=>f.endsWith(\".jsonl\")).map(f=>K.join(h,f))}catch{",
+  "try{S=z.readdirSync(h).filter(f=>f.endsWith(\".jsonl\")).map(f=>K.join(h,f)).map(f=>{try{return[f,z.statSync(f).mtimeMs]}catch{return[f,0]}}).sort((a,b)=>b[1]-a[1]).slice(0,1).map(x=>x[0])}catch{"
+ ],
+ [
+  "continue}let y=di?.({",
+  "continue}if(__lastMsgAge(f)>On)continue;let y=di?.({"
+ ],
+ [
+  ")??Ha(K.basename(h));e.add(f),console.log(`[Pixel Agents] Watcher: detected global session ${",
+  ")??Ha(K.basename(h));if(y===\"__HIDE__\"){e.add(f);continue}e.add(f),console.log(`[Pixel Agents] Watcher: detected global session ${"
+ ]
+]

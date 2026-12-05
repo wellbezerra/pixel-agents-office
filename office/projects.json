@@ -1,0 +1,10 @@
+{
+  "seed": null,
+  "projects": [
+    {"name": "Maestro", "color": "#f5c542", "design": "executive", "active": true, "match": ["/Documents/maestro"]},
+    {"name": "Harness", "color": "#e67e22", "design": "factory", "active": true, "match": ["/Documents/maestri-template-ts"]},
+    {"name": "Pixel Office", "color": "#3498db", "design": "studio", "active": false, "match": ["/Documents/pixel-office"]},
+    {"name": "Second Brain", "color": "#9b59b6", "design": "library", "active": true, "match": ["/Documents/second-brain"]},
+    {"name": "Kanban", "color": "#2ecc71", "design": "warroom", "active": false, "match": ["/Documents/kanban", "/Documents/brain"]}
+  ]
+}
