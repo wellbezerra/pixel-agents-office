@@ -74,5 +74,13 @@ install -m 644 pi/pixel-agents-mirror.service ~/.config/systemd/user/
 systemctl --user daemon-reload && systemctl --user enable --now pixel-agents-mirror
 ```
 
+The mirror keeps one SSH master (`~/.ssh/cm-pixel-<user>@<host>`) and reconnects with backoff (10 s to 5 min),
+so the Pi's sshd never sees a connection per cycle. Check it and read its errors with:
+
+```bash
+ssh -o ControlPath='~/.ssh/cm-pixel-%r@%h' -O check wsb@192.168.15.7
+journalctl --user -u pixel-agents-mirror
+```
+
 Measured on Wi-Fi: 30–50 ms per hook event; changes that depend on the session file arrive within ~2 s.
 Every Claude Code transcript is copied to the Pi.
