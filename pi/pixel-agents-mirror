@@ -1,9 +1,50 @@
 #!/usr/bin/env bash
 # Mirror Claude Code session files to the Pixel Agents server on the Pi (append-only JSONL).
+#
+# The Pi's sshd penalises clients that connect often, so this script owns one master connection and
+# every rsync goes through it. rsync can never open a TCP connection of its own; only the loop below
+# connects, with exponential backoff while the Pi is unreachable. Errors go to stderr (the journal).
 PI="${PIXEL_AGENTS_PI:-wsb@192.168.15.7}"
+SOURCE="${PIXEL_AGENTS_MIRROR_SOURCE:-$HOME/.claude/projects}"
 INTERVAL="${PIXEL_AGENTS_MIRROR_INTERVAL:-2}"
-SSH="ssh -o BatchMode=yes -o ConnectTimeout=3 -o ControlMaster=auto -o ControlPath=$HOME/.ssh/cm-pixel-%r@%h -o ControlPersist=10m -o ServerAliveInterval=15"
+BACKOFF_MIN=10
+BACKOFF_MAX=300
+SOCKET="$HOME/.ssh/cm-pixel-%r@%h"
+OPTS=(-o BatchMode=yes -o ConnectTimeout=5 -o "ControlPath=$SOCKET")
+# ProxyCommand is ignored when the master socket works; without it, ssh fails instead of connecting.
+SLAVE="ssh ${OPTS[*]} -o ControlMaster=no -o ProxyCommand=false"
+
+# Expanded socket path, so a stale file can be removed before starting a new master.
+socket_file=$(ssh -G -T -o "ControlPath=$SOCKET" "$PI" | awk '$1 == "controlpath" {print $2}')
+
+master_running() { ssh "${OPTS[@]}" -O check "$PI" >/dev/null 2>&1; }
+
+start_master() {
+  rm -f "$socket_file"
+  ssh "${OPTS[@]}" -o ControlMaster=yes -o ControlPersist=no \
+    -o ServerAliveInterval=15 -o ServerAliveCountMax=3 -fN "$PI"
+}
+
+backoff=$BACKOFF_MIN
 while true; do
-  rsync -a --append-verify -e "$SSH" "$HOME/.claude/projects/" "$PI:.claude/projects/" 2>/dev/null
+  if ! master_running; then
+    echo "opening SSH master to $PI" >&2
+    if ! start_master; then
+      echo "SSH master to $PI failed; retrying in ${backoff}s" >&2
+      sleep "$backoff"
+      backoff=$((backoff * 2 > BACKOFF_MAX ? BACKOFF_MAX : backoff * 2))
+      continue
+    fi
+  fi
+  rsync -a --append-verify --timeout=60 -e "$SLAVE" "$SOURCE/" "$PI:.claude/projects/"
+  status=$?
+  # 24: a session file vanished during the transfer, which is harmless.
+  if [ "$status" -ne 0 ] && [ "$status" -ne 24 ]; then
+    echo "rsync to $PI failed with status $status; retrying in ${backoff}s" >&2
+    sleep "$backoff"
+    backoff=$((backoff * 2 > BACKOFF_MAX ? BACKOFF_MAX : backoff * 2))
+    continue
+  fi
+  backoff=$BACKOFF_MIN
   sleep "$INTERVAL"
 done
