@@ -1,0 +1,11 @@
+[Unit]
+Description=Mirror Claude Code sessions to the Pixel Agents server on the Pi
+After=network-online.target
+
+[Service]
+ExecStart=%h/.local/bin/pixel-agents-mirror
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

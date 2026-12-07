@@ -50,3 +50,29 @@ Add Directories (name, path, characters) in the UI or in `~/.pixel-agents/config
 ## Licence
 
 Pixel Agents is MIT-licensed by its authors; this repository only holds patches, original tiles and scripts.
+
+## Serving from a Raspberry Pi
+
+The agents run on the PC; the server runs on the Pi (same user and home on both, so session paths match).
+The server only adopts an agent by reading its session file, so the PC sends two things:
+
+- **hook events** straight to the Pi (`pi/point-hooks-to-pi.sh`: the hook and status line post to
+  `server.host` with a 300 ms timeout, so a Pi that is down costs about 0.3 s per hook, never more);
+- **session files** (`~/.claude/projects`), mirrored every 2 s with `rsync --append-verify`
+  (`pi/pixel-agents-mirror`, run as the user service `pi/pixel-agents-mirror.service`).
+
+```bash
+# PC: copy the patched install and the office config
+rsync -a ~/.local/share/pixel-agents-local/ PI:.local/share/pixel-agents-local/
+rsync -a --exclude server.json --exclude servers/ --exclude standalone-token --exclude hooks/ ~/.pixel-agents/ PI:.pixel-agents/
+# Pi: start the server (Docker, restarts on boot, LAN address only, no embedded terminal)
+pi/run-on-pi.sh 192.168.15.7
+# PC: stop any local server, point the hooks at the Pi, start the mirror
+pi/point-hooks-to-pi.sh wsb@192.168.15.7
+install -m 755 pi/pixel-agents-mirror ~/.local/bin/
+install -m 644 pi/pixel-agents-mirror.service ~/.config/systemd/user/
+systemctl --user daemon-reload && systemctl --user enable --now pixel-agents-mirror
+```
+
+Measured on Wi-Fi: 30–50 ms per hook event; changes that depend on the session file arrive within ~2 s.
+Every Claude Code transcript is copied to the Pi.
